@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using System.Linq;
+
 public class GreetingRuleEngine
 {
-  
     private readonly List<IGreetingRule> _rules;
 
 // 3. Initialize the Engine with Rules

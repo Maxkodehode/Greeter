@@ -4,7 +4,7 @@ using System;
 public interface IGreetingRule
 {
   bool IsMatch (GreetingContext context);
-  string GetGreeting (GreetingContext context);
+  string GetGreeting (GreetingContext context); 
 }
 
 

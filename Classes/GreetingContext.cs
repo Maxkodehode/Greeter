@@ -9,4 +9,4 @@ public record GreetingContext(
   int BirthMonth,
   int BirthDay,
   bool IsBirthday = false
-);
+); 

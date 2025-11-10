@@ -62,9 +62,10 @@ public class Program
         // 4. Run the Engine
         string customizedGreeting = engine.GetGreeting(context);
 
-
-        Console.WriteLine($"Current Time: {now.ToShortTimeString()} ({now.DayOfWeek})");
-        Console.WriteLine($"Your personalized greeting: **{customizedGreeting}**");
+// Display result
+        Console.WriteLine("\n-------------------------");
+        Console.WriteLine($"Current Time: {now.ToShortTimeString()} ({now.DayOfWeek}), {now.Day} of {now.ToString("MMMM")}");
+        Console.WriteLine($"Greeting: **{customizedGreeting}**");
         Console.WriteLine("-------------------------\n");
     }
 }
